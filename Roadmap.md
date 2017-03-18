@@ -12,7 +12,7 @@ Actions:
 - [x] Remplir le document sur le drive
 - [ ] Mettre le document au propre  
   
-Date d'échéance : 25 Mars 2017  
+**Date d'échéance : 25 Mars 2017**  
 Info / Commentaire :  
   
 ### Choix des outils
@@ -30,6 +30,6 @@ Outils:
 * RTOS : nOS ou uCOS-III  
 * Interface graphique : Java crossplatform  
 
-Date d'échéance : 25 Mars 2017  
+**Date d'échéance : 25 Mars 2017**  
 Info / Commentaire :   
 
