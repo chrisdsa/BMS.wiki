@@ -10,8 +10,10 @@ Critère de succès: Signature d'un professeur et du directeur
 Actions:  
 - [x] Réunion d'équipe pour discuter du projet  
 - [x] Remplir le document sur le drive
-- [ ] Mettre le document au propre  
-  
+- [X] Mettre le document au propre  
+- [X] Signature du professeur  
+- [ ] Approbation du projet par le directeur  
+    
 **Date d'échéance : 25 Mars 2017**  
 Info / Commentaire :  
   
