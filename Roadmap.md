@@ -1,7 +1,6 @@
 # Roadmap ELE791
-## La section pour la conception irait ici
--Les grandes section ( Nouveau = en haut), c'est pour pas toujours avoir en scroller en bas   
--Les petites section ( Nouveau = vers le bas) 
+## Cahier des charges
+
 ## Proposition et préparation du projet
 ### Document de proposition de projet
 Statue : En cours  
@@ -35,3 +34,12 @@ Outils:
 **Date d'échéance : 25 Mars 2017**  
 Info / Commentaire :   
 
+# Encadrement  
+Rencontre aux 2 semaines pour discuter de l’avancement des travaux, des problèmes 
+rencontrés, des solutions proposées et des étapes à venir.  
+  
+# Évaluation  
+L’évaluation sera composée de deux rapport et d’une présentation. Le premier 
+rapport couvrira l’analyse des besoins et le cahier de charge. Pondération : 35%  
+Le deuxième rapport couvrira la conception et les résultats. Pondération : 45%  
+La présentation finale comptera pour 20% de la note finale.  
