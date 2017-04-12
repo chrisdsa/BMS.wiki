@@ -1,0 +1,10 @@
+# Outils    
+* Programmation : Eclipse IDE, CubeMX comme référence  
+* Mathématique / Simulation : Octave  
+* Gestion de projet et documentation : Github
+* Traitement de texte : LaTeX
+* Logiciel de CAD : KiCad, Openscad  
+* Système de contrôle de version : Git  
+* Plateforme embarqué : STM32 Nucléo STM32F446RE  
+* RTOS : nOS    
+* Interface graphique : Java crossplatform  
