@@ -6,5 +6,5 @@
 * Logiciel de CAD : KiCad, Openscad  
 * Système de contrôle de version : Git  
 * Plateforme embarqué : STM32 Nucléo STM32F446RE  
-* RTOS : nOS    
+* RTOS : nOS, uC/OS III    
 * Interface graphique : Java crossplatform  
