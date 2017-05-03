@@ -13,3 +13,4 @@
 * Intégration continue : Travis-CI
 * Test unitaire : ceedling (unity, cmock)
 * Standard : MISRA-C 2012
+* Méthodologie : TDD, Extreme Programming, Agile
