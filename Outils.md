@@ -8,3 +8,7 @@
 * Plateforme embarqué : STM32 Nucléo STM32F446RE  
 * RTOS : nOS, uC/OS III    
 * Interface graphique : Java crossplatform  
+* Analyse statique : splint, cppcheck, coverity
+* Intégration continue : Travis-CI
+* Test unitaire : ceedling (unity, cmock)
+* Standard : MISRA-C 2012
