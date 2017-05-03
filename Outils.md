@@ -9,7 +9,7 @@
 * RTOS : nOS, uC/OS-III
 * Stack : uC/CAN    
 * Interface graphique : Java  
-* Analyse statique : splint, cppcheck, coverity
+* Analyse statique : splint, cppcheck, coverity, gcc (-Wall -Wextra)
 * Intégration continue : Travis-CI
 * Test unitaire : ceedling (unity, cmock)
 * Standard : MISRA-C 2012
