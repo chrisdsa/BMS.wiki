@@ -1,5 +1,20 @@
 # Roadmap ELE791
-## Cahier des charges
+## Cahier de charge
+Statue : En Cours  
+Objectif: Rédiger le cahier de charge   
+Critère de succès: Cahier de charge approuvé par le professeur  
+- [ ] Contexte et définition du problème  
+- [ ] Objectifs  
+- [ ] Description des méthode  de travail   
+- [ ] Périmètre (limites)  
+- [ ] Description fonctionnelle  
+- [ ] Spécification détaillée  
+- [ ] Ressources  
+- [ ] Échéancier  
+
+**Date d'échéance : 30 Mai 2017**  
+Info / Commentaire :  
+
 
 ## Proposition et préparation du projet
 ### Document de proposition de projet
