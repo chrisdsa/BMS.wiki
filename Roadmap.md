@@ -6,7 +6,6 @@ Critère de succès: Cahier de charge approuvé par le professeur
 - [ ] Contexte et définition du problème  
 - [ ] Objectifs  
 - [ ] Description des méthode  de travail   
-- [ ] Périmètre (limites)  
 - [ ] Description fonctionnelle  
 - [ ] Spécification détaillée  
 - [ ] Ressources  
